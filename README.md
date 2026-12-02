@@ -2,7 +2,21 @@
 
 **Symmetry-Breaking Bifurcations from the Cubic Equilibrium in Two-Term Inverse-Power Clusters**
 
-## Current public status (updated 2026-11-22)
+## Citing Paper 3
+
+Toni Mladenovski and Mihail Mladenski are the authors of both versions, in that order.
+Toni is the corresponding author ([ORCID 0009-0009-8343-662X](https://orcid.org/0009-0009-8343-662X)).
+The versioned records list Toni with EITNetworks LLC and give these affiliations for Mihail:
+
+| Software archive | Mihail Mladenski’s affiliation in that version | Version DOI | Citation export |
+| --- | --- | --- | --- |
+| 2.0.0 · 27 November 2026 | Independent Researcher, Woodland Park, New Jersey, USA | [10.5281/zenodo.24603865](https://doi.org/10.5281/zenodo.24603865) | [BibTeX](https://zenodo.org/records/24603865/export/bibtex) |
+| 1.0.0 · 17 November 2026 | EITNetworks LLC, Tobyhanna, Pennsylvania, USA (scientific affiliation recorded at release) | [10.5281/zenodo.24298041](https://doi.org/10.5281/zenodo.24298041) | [BibTeX](https://zenodo.org/records/24298041/export/bibtex) |
+
+Cite the DOI for the version used. Both DOIs identify the *EIT-LJ Cube Bifurcations (Paper 3): code, certificates and audit records* software archive, which includes the manuscript.
+The [concept DOI](https://doi.org/10.5281/zenodo.24298040) identifies the series. The repository’s [CITATION.cff](CITATION.cff) describes GitHub release `v1.0.0`.
+
+## V1.0.0 release and submission status (as of 22 November 2026)
 
 - **Public research release:** GitHub release [`v1.0.0`](https://github.com/eit-orbitos/EIT_LJ_CUBE_BIFURCATIONS/releases/tag/v1.0.0)
   (published 2026-11-17) and Zenodo version record DOI
@@ -29,7 +43,7 @@ copyright metadata, version/status metadata, PDF document properties, the archiv
 index/status records, release notes, release tooling, checksums and packaging. It is checked against V0.4-dev.6 and
 against V1.0.0-rc2 by `scripts/check_preservation_V1_0_0.py` (`docs/V1.0.0_PRESERVATION_CHECK.md`).
 
-## Authors
+## Authors as recorded in V1.0.0
 
 - **Toni Mladenovski** — EITNetworks LLC, Tobyhanna, Pennsylvania, USA (Founder). Corresponding author,
   info@eitnetworks.org, ORCID 0009-0009-8343-662X.
