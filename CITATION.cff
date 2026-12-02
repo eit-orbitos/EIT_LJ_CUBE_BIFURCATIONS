@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "Cite this GitHub release as version 1.0.0. For the version 2.0.0 archive, use the citation in the README."
 type: software
 title: "EIT-LJ Cube Bifurcations (Paper 3): code, certificates and audit records"
 version: "1.0.0"
@@ -31,8 +31,9 @@ keywords:
   - computer-assisted proof
   - ball arithmetic
 license: PolyForm-Noncommercial-1.0.0
-# repository-code: "[PAPER 3 GITHUB RELEASE — TO BE ASSIGNED AT PUBLIC RELEASE]"
-# doi: "[PAPER 3 ZENODO DOI — TO BE ASSIGNED AT PUBLIC RELEASE]"
+repository-code: "https://github.com/eit-orbitos/EIT_LJ_CUBE_BIFURCATIONS"
+doi: "10.5281/zenodo.24298041"
+date-released: 2026-11-17
 references:
   - type: software
     title: "EIT-LJ Full-Vector Equilibria and Stability (Paper 2): code, certificates and audit records"
